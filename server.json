@@ -3,8 +3,28 @@
   "name": "com.muslimsalat/mcp",
   "title": "MuslimSalat Prayer Times",
   "description": "Prayer times from local mosque timetables, next prayer, Qibla, Ramadan and Hijri date. Read-only.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://muslimsalat.com",
+  "repository": {
+    "url": "https://github.com/MuslimSalat/muslimsalat-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://muslimsalat.com/static/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://muslimsalat.com/static/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
