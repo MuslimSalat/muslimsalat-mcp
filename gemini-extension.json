@@ -1,0 +1,10 @@
+{
+  "name": "muslimsalat",
+  "version": "1.0.0",
+  "description": "Prayer times from local mosque timetables, next prayer, Qibla, Ramadan and Hijri date, from MuslimSalat.com. Read-only, no sign-in.",
+  "mcpServers": {
+    "muslimsalat": {
+      "httpUrl": "https://mcp.muslimsalat.com"
+    }
+  }
+}
