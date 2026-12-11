@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "muslimsalat": {
+      "type": "http",
+      "url": "https://mcp.muslimsalat.com"
+    }
+  }
+}
