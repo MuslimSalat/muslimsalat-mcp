@@ -26,6 +26,7 @@
 | **ChatGPT** | Settings › Apps & Connectors › turn on developer mode › add a connector with the address |
 | **VS Code** (`.vscode/mcp.json`) | `{ "servers": { "muslimsalat": { "type": "http", "url": "https://mcp.muslimsalat.com" } } }` |
 | **Cursor** (`~/.cursor/mcp.json`) | `{ "mcpServers": { "muslimsalat": { "url": "https://mcp.muslimsalat.com" } } }` |
+| **Cline** | MCP Servers › Remote Servers, add `https://mcp.muslimsalat.com/mcp` (Streamable HTTP), or in the Cline CLI: `cline mcp add muslimsalat https://mcp.muslimsalat.com/mcp --transport streamableHttp --yes` |
 | **Gemini CLI** | `gemini extensions install https://github.com/MuslimSalat/muslimsalat-mcp` |
 | **Home Assistant** | Add the address in the **Model Context Protocol** integration, so Assist can answer "when is Maghrib?" |
 | **Anything else** | Any MCP client that supports remote servers over Streamable HTTP |
