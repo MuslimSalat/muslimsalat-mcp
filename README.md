@@ -1,6 +1,8 @@
 <p align="center"><img src="assets/icon-512.png" width="128" height="128" alt="MuslimSalat"></p>
 
 # MuslimSalat MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-muslimsalat-muslimsalat-mcp-4de4fa60/badge.svg)](https://www.tensorblock.co/mcp/servers/github-muslimsalat-muslimsalat-mcp-4de4fa60)
+
 
 **Give any AI assistant accurate prayer times.** Ask for today's times, the next prayer, the Qibla, Ramadan, the Hijri date, calendar alarms and smart-home setups, from [muslimsalat.com](https://muslimsalat.com). The times follow **the local mosque's own timetable** wherever one is known. Free and open: there's no sign-in, it only reads, and it stores nothing.
 
